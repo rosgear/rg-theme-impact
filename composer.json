@@ -1,0 +1,26 @@
+{
+    "name": "rosgear/rg-theme-impact",
+    "description": "Theme \"Impact\" for RG CMS",
+    "keywords": ["rosgear", "cms", "theme"],
+    "homepage": "https://rosgear.ru/theme/rg-theme-impact/",
+    "type": "theme",
+    "license": "GPL-2.0-or-later",
+    "authors": [
+        {
+            "name": "Anton Tivonenko",
+            "email": "anton.tivonenko@gmail.com",
+            "homepage": "https://rosgear.ru/"
+        }
+    ],
+    "require": {
+        "rosgear/ge2-composer-plugin": "*"
+    },
+    "extra": {
+        "ge": {
+            "type": "frontend",
+            "name": "impact"
+        }
+    },
+    "minimum-stability": "dev",
+    "prefer-stable": true
+}
