@@ -1,0 +1,31 @@
+<?php
+/**
+ * Статья по умолчанию.
+ * 
+ * Шаблон статьи.
+ * 
+ * @author Anton Tivonenko <anton.tivonenko@gmail.com>
+ * @copyright Copyright (c) 2015 RosGear
+ * @package Theme
+ * @subpackage Impact
+ * @since 1.0
+ * 
+ * @var \Ge\Site\Data\Model\Article $article
+ * @var bool $showTextBefore
+ * @var string $textBefore
+ * @var string $header
+ * @var string $text
+ * @var bool $showTextAfter
+ * @var string $textAfter
+ */
+
+?>
+<article class="blog-details">
+    <?= $showTextBefore ? $textBefore : '' ?>
+<?php if ($showHeader) : ?>
+    <h2 class="title"><?= $header ?></h2>
+<?php endif ?>
+    <div style="text-align:right"><?= $this->page->formatDate($publishDate, 'd MMMM Y') ?></div>
+    <div class="content"><?= $text ?></div>
+    <?= $showTextAfter ? $textAfter : '' ?>
+</article>

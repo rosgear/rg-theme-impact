@@ -1,0 +1,45 @@
+<?php
+/**
+ * Макет главной страницы.
+ * 
+ * @author Anton Tivonenko <anton.tivonenko@gmail.com>
+ * @copyright Copyright (c) 2015 RosGear
+ * @package Theme
+ * @subpackage Impact
+ * @since 1.0
+ * 
+ * @var \Ge\View\LayoutView $this
+ * @var string $content
+ */
+
+use Ge\Helper\Url;
+
+$this->registerAsset('main');
+?>
+<!DOCTYPE HTML>
+<html lang="<?= $this->getLang() ?>">
+<head>
+    <meta charset="<?= $this->getCharset() ?>">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <?php $this->head() ?>
+</head>
+
+<body>
+    <?php $this->beginBody() ?>
+    <?= $this->renderFrom('partials/topper') ?>
+    <?= $this->renderFrom('partials/header') ?>
+    <?= Url::isHome() ? $this->renderFrom('sections/hero') : '' ?>
+
+    <main id="main">
+    <?= $content ?>
+    </main>
+
+    <?= $this->renderFrom('partials/footer') ?>
+    <?php $this->endBody() ?>
+</body>
+
+</html>
+<?php
+
+?>

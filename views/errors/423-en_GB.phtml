@@ -1,0 +1,42 @@
+<?php
+/**
+ * Шаблон ошибки 423 (Locked).
+ * 
+ * @author Anton Tivonenko <anton.tivonenko@gmail.com>
+ * @copyright Copyright (c) 2015 RosGear
+ * @package Theme
+ * @subpackage Impact
+ * @since 1.0
+ */
+?>
+<!DOCTYPE HTML>
+<html lang="en-GB">
+<head>
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Error 423 (Page Locked)</title>
+    <link type="image/png" href="<?= Ge::getAlias('@theme::/assets/ico/favicon.ico') ?>" rel="icon" sizes="16x16">
+    <link rel="stylesheet" href="<?= Ge::getAlias('@theme::/vendors/bootstrap/css/bootstrap.min.css') ?>" />
+    <link rel="stylesheet" href="<?= Ge::getAlias('@theme::/assets/css/main.css') ?>" />
+</head>
+
+<body>
+    <section class="blog">
+        <div class="container aos-init aos-animate" data-aos="fade-up">
+            <div class="row g-5">
+                <div class="col-lg-12">
+                    <article class="blog-details">
+                        <h2 class="title">Error 423 (Page Locked)</h2>
+                        <div class="content">
+                            <p>Unfortunately, this page does not exist.</p>
+                            <p>You probably do not have access or your IP address has been blacklisted.</p>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </div>
+    </section>
+</body>
+
+</html>

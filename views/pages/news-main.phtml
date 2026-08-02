@@ -1,0 +1,26 @@
+<?php
+/**
+ * Новости.
+ * 
+ * Шаблон страницы.
+ * 
+ * @author Anton Tivonenko <anton.tivonenko@gmail.com>
+ * @copyright Copyright (c) 2015 RosGear
+ * @package Theme
+ * @subpackage Impact
+ * @since 1.0
+ * 
+ * @var \Ge\View\View $this
+ */
+
+echo $this->renderFrom('../partials/breadcrumbs');
+?>
+<section class="blog">
+    <div class="container aos-init aos-animate" data-aos="fade-up">
+        <div class="row g-5">
+            <div class="col-lg-12">
+                <?= $this->widget('rg.wd.articles', ['itemsView'=>'/partials/news-main-items','pagination'=>['defaultLimit'=>'3',],'sort'=>[],]) ?>
+            </div>
+        </div>
+    </div>
+</section>
