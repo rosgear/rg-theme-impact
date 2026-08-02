@@ -1,0 +1,157 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<data>
+    <title>Элементы меню сайта</title>
+    <description>Элементы главного меню сайта</description>
+    <language>ru-RU</language>
+    <version>1.0</version>
+    <created>2025-01-01 12:00:00</created>
+    <clear>1</clear>
+
+    <items>
+        <item>
+            <id>1</id>
+            <parent_id>0</parent_id>
+            <menu_id>1</menu_id>
+            <count>0</count>
+            <index>1</index>
+            <type>anchor</type>
+            <name>О нас</name>
+            <description>Пункт "О нас"</description>
+            <url>/#about</url>
+            <visible>1</visible>
+        </item>
+        <item>
+            <id>2</id>
+            <parent_id>0</parent_id>
+            <menu_id>1</menu_id>
+            <count>0</count>
+            <index>2</index>
+            <type>anchor</type>
+            <name>Услуги</name>
+            <description>Пункт "Услуги"</description>
+            <url>/#services</url>
+            <visible>1</visible>
+        </item>
+        <item>
+            <id>3</id>
+            <parent_id>0</parent_id>
+            <menu_id>1</menu_id>
+            <count>0</count>
+            <index>3</index>
+            <type>anchor</type>
+            <name>Отзывы</name>
+            <description>Пункт "Отзывы"</description>
+            <url>/#testimonials</url>
+            <visible>1</visible>
+        </item>
+        <item>
+            <id>4</id>
+            <parent_id>0</parent_id>
+            <menu_id>1</menu_id>
+            <count>0</count>
+            <index>4</index>
+            <type>anchor</type>
+            <name>Портфолио</name>
+            <description>Пункт "Портфолио"</description>
+            <url>/#portfolio</url>
+            <visible>1</visible>
+        </item>
+        <item>
+            <id>5</id>
+            <parent_id>0</parent_id>
+            <menu_id>1</menu_id>
+            <count>0</count>
+            <index>5</index>
+            <type>anchor</type>
+            <name>Наша команда</name>
+            <description>Пункт "Наша команда"</description>
+            <url>/#team</url>
+            <visible>1</visible>
+        </item>
+        <item>
+            <id>6</id>
+            <parent_id>0</parent_id>
+            <menu_id>1</menu_id>
+            <count>0</count>
+            <index>6</index>
+            <type>anchor</type>
+            <name>Цены</name>
+            <description>Пункт "Цены"</description>
+            <url>/#pricing</url>
+            <visible>1</visible>
+        </item>
+        <item>
+            <id>7</id>
+            <parent_id>0</parent_id>
+            <menu_id>1</menu_id>
+            <count>0</count>
+            <index>7</index>
+            <type>anchor</type>
+            <name>ЧЗВ</name>
+            <description>Пункт "Часто задаваемые вопросы"</description>
+            <url>/#faq</url>
+            <visible>1</visible>
+        </item>
+        <item>
+            <id>8</id>
+            <parent_id>0</parent_id>
+            <menu_id>1</menu_id>
+            <count>0</count>
+            <index>8</index>
+            <type>anchor</type>
+            <name>Недавние Посты</name>
+            <description>Пункт "Недавние Посты"</description>
+            <url>/#recent-posts</url>
+            <visible>1</visible>
+        </item>
+        <item>
+            <id>9</id>
+            <parent_id>0</parent_id>
+            <menu_id>1</menu_id>
+            <count>0</count>
+            <index>9</index>
+            <type>anchor</type>
+            <name>Контакты</name>
+            <description>Пункт "Контакты"</description>
+            <url>/#contact</url>
+            <visible>1</visible>
+        </item>
+
+        <item>
+            <id>10</id>
+            <parent_id>9</parent_id>
+            <menu_id>1</menu_id>
+            <count>0</count>
+            <index>1</index>
+            <type>anchor</type>
+            <name>Адрес</name>
+            <description>Пункт "Адрес"</description>
+            <url>/#address</url>
+            <visible>1</visible>
+        </item>
+        <item>
+            <id>11</id>
+            <parent_id>9</parent_id>
+            <menu_id>1</menu_id>
+            <count>0</count>
+            <index>2</index>
+            <type>anchor</type>
+            <name>Карта</name>
+            <description>Пункт "Карта"</description>
+            <url>/#map</url>
+            <visible>1</visible>
+        </item>
+        <item>
+            <id>12</id>
+            <parent_id>9</parent_id>
+            <menu_id>1</menu_id>
+            <count>0</count>
+            <index>3</index>
+            <type>anchor</type>
+            <name>Перезвонить</name>
+            <description>Пункт "Перезвонить"</description>
+            <url>/#callback</url>
+            <visible>1</visible>
+        </item>
+    </items>
+</data>

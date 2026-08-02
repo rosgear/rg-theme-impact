@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<data>
+    <title>Метки (тегов) терминов</title>
+    <description>Метки (тегов) терминов</description>
+    <language>ru-RU</language>
+    <version>1.0</version>
+    <created>2025-01-01 12:00:00</created>
+    <clear>1</clear>
+
+    <items>
+        <item>
+            <id>5</id>
+            <tag_id>1</tag_id>
+            <term_id>1</term_id>
+            <group_id>3</group_id>
+        </item>
+        <item>
+            <id>5</id>
+            <tag_id>2</tag_id>
+            <term_id>1</term_id>
+            <group_id>3</group_id>
+        </item>
+        <item>
+            <id>5</id>
+            <tag_id>3</tag_id>
+            <term_id>1</term_id>
+            <group_id>3</group_id>
+        </item>
+    </items>
+</data>

@@ -1,0 +1,247 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<data>
+    <title>Типы материалов</title>
+    <description>Все типы материалов сайта</description>
+    <language>ru-RU</language>
+    <version>1.0</version>
+    <created>2025-01-01 12:00:00</created>
+    <clear>1</clear>
+
+    <items>
+        <item>
+            <id>1</id>
+            <name>Все материалы</name>
+            <description>Все материалы сайта</description>
+            <icon>/modules/rg/rg.be.references.articles/assets/images/types/article.svg</icon>
+            <enabled>1</enabled>
+            <all>1</all>
+            <tab_attributes><![CDATA[
+{
+    "title": "",
+    "visible": 1,
+    "language": 0,
+    "template": "",
+    "pageTemplate": "",
+    "slugType": "0",
+    "category": 0,
+    "slugEnabled": 1,
+    "imageEnabled": 1,
+    "publishDateEnabled": 1,
+    "publishOnMain": 1,
+    "publishInCategories": 1,
+    "publish": 1
+}
+]]>
+            </tab_attributes>
+            <tab_announce><![CDATA[
+{
+    "title": "",
+    "visible": 1
+}
+]]>
+            </tab_announce>
+            <tab_text><![CDATA[
+{
+    "title": "",
+    "visible": 1
+}
+]]>
+            </tab_text>
+            <tab_seo><![CDATA[
+{
+    "title": "",
+    "visible": 1,
+    "metatagEnabled": 1,
+    "sitemapEnabled": 1,
+    "feedEnabled": 1,
+    "indexingEnabled": 1,
+    "directivesEnabled": 1
+}
+]]>
+            </tab_seo>
+            <tab_additionally><![CDATA[
+{
+    "title": "",
+    "visible": 1,
+    "fldInSearchCheck": 1, 
+    "fldInSitemapCheck": 1, 
+    "fldCachingCheck": 1, 
+    "fldIndexShow": 1, 
+    "fldHitsShow": 1,
+    "fldTagsShow": 1,
+    "fldInSearchShow": 1,
+    "fldInSitemapShow": 1,
+    "fldCachingShow": 1
+}
+]]>
+            </tab_additionally>
+        </item>
+
+        <item>
+            <id>2</id>
+            <name>Новости сайта</name>
+            <description>Все новости сайта</description>
+            <icon>/uploads/img/article-types/news.svg</icon>
+            <enabled>1</enabled>
+            <all>0</all>
+            <columns><![CDATA[
+{
+    "index": {"enabled": false},
+    "slugType": {"enabled": false},
+    "slug": {"enabled": false},
+    "template": {"enabled": false},
+    "pageTemplate": {"enabled": false},
+    "languageName": {"enabled": false},
+    "categoryName": {"enabled": false},
+    "indexing": {"enabled": false},
+    "hits": {"enabled": false},
+    "caching": {"enabled": false}
+}
+]]>
+            </columns>
+            <tab_attributes><![CDATA[
+{
+    "title": "",
+    "visible": 1,
+    "language": 570643,
+    "template": "articles/news",
+    "pageTemplate": "pages/news",
+    "slugType": 2,
+    "category": 1,
+    "slugEnabled": 0,
+    "imageEnabled": 1,
+    "publishDateEnabled": 1,
+    "publishOnMain": 1,
+    "publishInCategories": 1,
+    "publish": 1
+}
+]]>
+            </tab_attributes>
+            <tab_announce><![CDATA[
+{
+    "title": "",
+    "visible": 1
+}
+]]>
+            </tab_announce>
+            <tab_text><![CDATA[
+{
+    "title": "",
+    "visible": 1
+}
+]]>
+            </tab_text>
+            <tab_seo><![CDATA[
+{
+    "title": "",
+    "visible": 1,
+    "metatagEnabled": 1,
+    "sitemapEnabled": 1,
+    "feedEnabled": 1,
+    "indexingEnabled": 1,
+    "directivesEnabled": 1
+}
+]]>
+            </tab_seo>
+            <tab_additionally><![CDATA[
+{
+    "title": "",
+    "visible": 1,
+    "fldInSearchCheck": 1, 
+    "fldInSitemapCheck": 1, 
+    "fldCachingCheck": 1, 
+    "fldIndexShow": 1, 
+    "fldHitsShow": 1,
+    "fldTagsShow": 1,
+    "fldInSearchShow": 1,
+    "fldInSitemapShow": 1,
+    "fldCachingShow": 1
+}
+]]>
+            </tab_additionally>
+        </item>
+
+        <item>
+            <id>3</id>
+            <name>Статьи</name>
+            <description>Все (статические) статьи сайта</description>
+            <icon>/modules/rg/rg.be.references.articles/assets/images/types/article.svg</icon>
+            <enabled>1</enabled>
+            <all>0</all>
+            <columns><![CDATA[
+{
+    "index": {"enabled": false},
+    "slugType": {"enabled": false},
+    "slug": {"enabled": false},
+    "template": {"enabled": false},
+    "pageTemplate": {"enabled": false},
+    "languageName": {"enabled": false},
+    "categoryName": {"enabled": true},
+    "indexing": {"enabled": false},
+    "hits": {"enabled": true},
+    "caching": {"enabled": true}
+}
+]]>
+            </columns>
+            <tab_attributes><![CDATA[
+{
+    "title": "",
+    "visible": 1,
+    "language": 570643,
+    "template": "articles/default",
+    "pageTemplate": "pages/article",
+    "slugType": 1,
+    "slugEnabled": 1,
+    "imageEnabled": 1,
+    "publishDateEnabled": 1,
+    "publishOnMain": 1,
+    "publishInCategories": 1,
+    "publish": 1
+}
+]]>
+            </tab_attributes>
+            <tab_announce><![CDATA[
+{
+    "title": "",
+    "visible": 1
+}
+]]>
+            </tab_announce>
+            <tab_text><![CDATA[
+{
+    "title": "",
+    "visible": 1
+}
+]]>
+            </tab_text>
+            <tab_seo><![CDATA[
+{
+    "title": "",
+    "visible": 1,
+    "metatagEnabled": 1,
+    "sitemapEnabled": 1,
+    "feedEnabled": 1,
+    "indexingEnabled": 1,
+    "directivesEnabled": 1
+}
+]]>
+            </tab_seo>
+            <tab_additionally><![CDATA[
+{
+    "title": "",
+    "visible": 1,
+    "fldInSearchCheck": 1, 
+    "fldInSitemapCheck": 1, 
+    "fldCachingCheck": 1, 
+    "fldIndexShow": 1, 
+    "fldHitsShow": 1,
+    "fldTagsShow": 1,
+    "fldInSearchShow": 1,
+    "fldInSitemapShow": 1,
+    "fldCachingShow": 1
+}
+]]>
+            </tab_additionally>
+        </item>
+    </items>
+</data>

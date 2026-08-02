@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<data>
+    <title>Меню сайта</title>
+    <description>Меню сайта</description>
+    <language>ru-RU</language>
+    <version>1.0</version>
+    <created>2025-01-01 12:00:00</created>
+    <clear>1</clear>
+
+    <items>
+        <item>
+            <id>1</id>
+            <name>Верхнее меню</name>
+            <description>Верхнее меню сайта</description>
+            <visible>1</visible>
+        </item>
+    </items>
+</data>

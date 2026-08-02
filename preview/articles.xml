@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<data>
+    <title>Материалы сайта</title>
+    <description>Все материалы сайта</description>
+    <language>ru-RU</language>
+    <version>1.0</version>
+    <created>2025-01-01 12:00:00</created>
+    <clear>1</clear>
+
+    <items>
+        <!-- Новость -->
+        <item>
+            <!-- ru-RU -->
+            <language_id>570643</language_id>
+            <!-- материал - новость -->
+            <type_id>2</type_id>
+            <category_id>1</category_id>
+            <index>1</index>
+            <template>articles/news</template>
+            <page_template>pages/news</page_template>
+            <publish>1</publish>
+            <publish_on_main>1</publish_on_main>
+            <publish_in_categories>1</publish_in_categories>
+            <header>Образец новости</header>
+            <image>/uploads/img/article-image.jpg</image>
+            <slug_type>2</slug_type>
+            <slug>sample-news</slug>
+            <announce><![CDATA[Neque porro quisquam est qui dolorem ipsum quia dolor sit amet, consectetur, adipisci velit…]]></announce>
+            <text><![CDATA[<p style="text-align:jusitfy;">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Aliquam lectus risus, finibus ornare vestibulum et, feugiat quis dui. Vivamus sit amet dolor et magna facilisis rhoncus. Curabitur maximus est sed porta scelerisque. Sed suscipit, arcu volutpat feugiat posuere, eros nisi tristique nibh, mollis vehicula lectus tortor eu purus. Donec ut tortor blandit, sagittis diam eget, suscipit eros. Quisque at magna neque. Nulla faucibus mi at nunc mattis placerat. Pellentesque quis augue quis elit tristique auctor. Integer varius est orci, vel egestas felis dictum nec. Phasellus porta ex sit amet turpis finibus, sed vestibulum nisl efficitur. Praesent ultrices diam enim. In ut tellus sed sem placerat sollicitudin. Donec quis mollis dolor. Etiam viverra, arcu cursus porttitor porttitor, diam nunc auctor nisl, quis placerat magna erat et odio. Phasellus feugiat turpis quis mollis lacinia. Sed ac orci et nisi venenatis pharetra ac non arcu.</p>
+<p style="text-align:jusitfy;">In a dapibus nulla. Aenean erat orci, egestas non orci at, varius tempus risus. Ut suscipit lorem magna, quis auctor leo molestie ac. Integer ut efficitur neque. Curabitur sollicitudin ipsum dolor, et tempus massa lacinia a. Donec efficitur egestas facilisis. Aliquam feugiat convallis arcu quis sollicitudin. Nullam eleifend iaculis sapien id scelerisque.</p>]]>
+            </text>
+        </item>
+
+        <!-- Авторам -->
+        <item>
+            <!-- ru-RU -->
+            <language_id>570643</language_id>
+            <!-- материал - статья -->
+            <type_id>1</type_id>
+            <index>1</index>
+            <template>articles/default</template>
+            <page_template>pages/article</page_template>
+            <publish>1</publish>
+            <publish_on_main>1</publish_on_main>
+            <publish_in_categories>0</publish_in_categories>
+            <header>Образец статьи</header>
+            <slug_type>1</slug_type>
+            <slug>sample-article</slug>
+            <text><![CDATA[<p style="text-align:jusitfy;">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Aliquam lectus risus, finibus ornare vestibulum et, feugiat quis dui. Vivamus sit amet dolor et magna facilisis rhoncus. Curabitur maximus est sed porta scelerisque. Sed suscipit, arcu volutpat feugiat posuere, eros nisi tristique nibh, mollis vehicula lectus tortor eu purus. Donec ut tortor blandit, sagittis diam eget, suscipit eros. Quisque at magna neque. Nulla faucibus mi at nunc mattis placerat. Pellentesque quis augue quis elit tristique auctor. Integer varius est orci, vel egestas felis dictum nec. Phasellus porta ex sit amet turpis finibus, sed vestibulum nisl efficitur. Praesent ultrices diam enim. In ut tellus sed sem placerat sollicitudin. Donec quis mollis dolor. Etiam viverra, arcu cursus porttitor porttitor, diam nunc auctor nisl, quis placerat magna erat et odio. Phasellus feugiat turpis quis mollis lacinia. Sed ac orci et nisi venenatis pharetra ac non arcu.</p>
+<p style="text-align:jusitfy;">In a dapibus nulla. Aenean erat orci, egestas non orci at, varius tempus risus. Ut suscipit lorem magna, quis auctor leo molestie ac. Integer ut efficitur neque. Curabitur sollicitudin ipsum dolor, et tempus massa lacinia a. Donec efficitur egestas facilisis. Aliquam feugiat convallis arcu quis sollicitudin. Nullam eleifend iaculis sapien id scelerisque.</p>]]>
+            </text>
+        </item>
+
+        <!-- главная страница "Новости" -->
+        <item>
+            <!-- ru-RU -->
+            <language_id>570643</language_id>
+            <!-- материал - статья  -->
+            <type_id>1</type_id>
+            <!-- новости -->
+            <category_id>1</category_id>
+            <index>1</index>
+            <template>articles/news</template>
+            <page_template>pages/news-main</page_template>
+            <publish>1</publish>
+            <publish_on_main>1</publish_on_main>
+            <publish_in_categories>1</publish_in_categories>
+            <header>Новости</header>
+            <slug_type>3</slug_type>
+        </item>
+    </items>
+</data>

@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<data>
+    <title>Метки сайта</title>
+    <description>Метки сайта</description>
+    <language>ru-RU</language>
+    <version>1.0</version>
+    <created>2025-01-01 12:00:00</created>
+    <clear>1</clear>
+
+    <items>
+        <item>
+            <id>1</id>
+            <language_id>570643</language_id>
+            <name>бизнес</name>
+            <slug>business</slug>
+            <counter>1</counter>
+            <hits>0</hits>
+            <visible>1</visible>
+        </item>
+        <item>
+            <id>2</id>
+            <language_id>570643</language_id>
+            <name>аналитика</name>
+            <slug>analytics</slug>
+            <counter>1</counter>
+            <hits>0</hits>
+            <visible>1</visible>
+        </item>
+        <item>
+            <id>3</id>
+            <language_id>570643</language_id>
+            <name>стратегия</name>
+            <slug>strategy</slug>
+            <counter>1</counter>
+            <hits>0</hits>
+            <visible>1</visible>
+        </item>
+    </items>
+</data>
